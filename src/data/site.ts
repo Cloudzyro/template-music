@@ -3,7 +3,7 @@
 
 export const site = {
   name: "Halcyon Wire",
-  tagline: "Four-piece synth-rock from Lake Arden",
+  tagline: "Four-piece synth-rock from Stockport",
   description:
     "Halcyon Wire is a four-piece synth-rock band. Listen to the new album Static Bloom, find tour dates and tickets, shop merch and join the mailing list.",
   email: "hello@halcyonwire.example",
@@ -22,7 +22,7 @@ export const latestRelease = {
   kicker: "New album out now",
   title: "Static Bloom",
   type: "Album",
-  released: "October 17, 2026",
+  released: "17 October 2026",
   text: "Ten songs written in a borrowed farmhouse over one long winter. Louder, warmer and stranger than anything we've made before.",
   // Links to wherever people can stream or buy it.
   links: [
@@ -65,7 +65,7 @@ export const embeds: Embed[] = [
     service: "Apple Music",
     title: "Night Swimmer EP",
     subtitle: "EP, 2024",
-    embedUrl: "https://embed.music.apple.com/us/album/REPLACE_WITH_YOUR_ALBUM",
+    embedUrl: "https://embed.music.apple.com/gb/album/REPLACE_WITH_YOUR_ALBUM",
     height: 352,
     art: "tide",
   },
@@ -82,31 +82,31 @@ export type Show = {
 };
 
 export const shows: Show[] = [
-  { date: "2026-10-24", city: "Lake Arden, MN", venue: "The Foundry Room", note: "Album release show" },
-  { date: "2026-11-07", city: "Millbrook, WI", venue: "Paper Moon Hall" },
-  { date: "2026-11-14", city: "Cedar Falls, IA", venue: "Old Mill Ballroom" },
-  { date: "2026-12-04", city: "Harlow, IL", venue: "The Lantern", ticketsUrl: "https://example.com/tickets", soldOut: true },
-  { date: "2026-12-05", city: "Harlow, IL", venue: "The Lantern", ticketsUrl: "https://example.com/tickets", note: "Second night added" },
-  { date: "2026-12-12", city: "Brightwater, MI", venue: "Signal Hall", ticketsUrl: "https://example.com/tickets" },
-  { date: "2027-01-22", city: "Port Ellery, OH", venue: "Union Works", ticketsUrl: "https://example.com/tickets" },
-  { date: "2027-01-29", city: "Kingsford, PA", venue: "The Assembly", ticketsUrl: "https://example.com/tickets" },
-  { date: "2027-02-05", city: "Wrenfield, NY", venue: "Glasshouse", ticketsUrl: "https://example.com/tickets" },
-  { date: "2027-02-12", city: "Bay Hollow, MA", venue: "Harbor Light Theater", ticketsUrl: "https://example.com/tickets" },
+  { date: "2026-10-24", city: "Stockport", venue: "The Foundry Room", note: "Album launch show" },
+  { date: "2026-11-07", city: "Leeds", venue: "Paper Moon Hall" },
+  { date: "2026-11-14", city: "Glasgow", venue: "Old Mill Ballroom" },
+  { date: "2026-12-12", city: "Bristol", venue: "Signal Hall" },
+  { date: "2027-01-22", city: "Manchester", venue: "The Lantern", ticketsUrl: "https://example.com/tickets", soldOut: true },
+  { date: "2027-01-23", city: "Manchester", venue: "The Lantern", ticketsUrl: "https://example.com/tickets", note: "Second night added" },
+  { date: "2027-01-29", city: "Nottingham", venue: "Union Works", ticketsUrl: "https://example.com/tickets" },
+  { date: "2027-02-05", city: "Newcastle upon Tyne", venue: "The Assembly", ticketsUrl: "https://example.com/tickets" },
+  { date: "2027-02-12", city: "London", venue: "Glasshouse", ticketsUrl: "https://example.com/tickets" },
+  { date: "2027-02-19", city: "Brighton", venue: "Harbour Light Theatre", ticketsUrl: "https://example.com/tickets" },
 ];
 
 export const merch = [
-  { name: "Static Bloom vinyl", detail: "180g, translucent green", price: 32, url: "https://example.com/shop", art: "vinyl" },
-  { name: "Bloom tour tee", detail: "Heavyweight cotton, black", price: 28, url: "https://example.com/shop", art: "tee" },
-  { name: "Wire logo hoodie", detail: "Garment dyed, charcoal", price: 55, url: "https://example.com/shop", art: "hoodie" },
-  { name: "Cassette and zine", detail: "Limited run of 300", price: 18, url: "https://example.com/shop", art: "tape" },
+  { name: "Static Bloom vinyl", detail: "180g, translucent green", price: 27, url: "https://example.com/shop", art: "vinyl" },
+  { name: "Bloom tour T-shirt", detail: "Heavyweight cotton, black", price: 25, url: "https://example.com/shop", art: "tee" },
+  { name: "Wire logo hoodie", detail: "Garment dyed, charcoal", price: 45, url: "https://example.com/shop", art: "hoodie" },
+  { name: "Cassette and zine", detail: "Limited run of 300", price: 14, url: "https://example.com/shop", art: "tape" },
 ] as const;
 
 export const press = {
   shortBio:
-    "Halcyon Wire is a four-piece synth-rock band from Lake Arden, Minnesota, known for big-hearted choruses, analog synths and a live show that runs on pure volume.",
+    "Halcyon Wire is a four-piece synth-rock band from Stockport, known for big-hearted choruses, analogue synths and a live show that runs on pure volume.",
   longBio: [
-    "Halcyon Wire started in 2019 when singer Juno Marlowe and guitarist Theo Brannigan swapped demos over a long Lake Arden winter. Bassist Priya Castellane and drummer Ollie Varga joined a year later, and the band spent the next three years playing every basement, bar and backyard that would have them.",
-    "Their 2024 debut, Night Swimmer EP, built a word-of-mouth following on college radio. Static Bloom, their first full-length album, was recorded live to tape in a borrowed farmhouse and released in October 2026.",
+    "Halcyon Wire started in 2019 when singer Juno Marlowe and guitarist Theo Brannigan swapped demos over a long, wet Pennine winter. Bassist Priya Castellane and drummer Ollie Varga joined a year later, and the band spent the next three years playing every pub back room, student union and village hall that would have them.",
+    "Their 2024 debut, Night Swimmer EP, built a word-of-mouth following on student radio and late-night specialist shows. Static Bloom, their first full-length album, was recorded live to tape in a borrowed farmhouse and released in October 2026.",
     "On stage the band trades the polish of the records for something rawer: longer songs, louder synths and a crowd that sings every word back.",
   ],
   members: [
@@ -116,8 +116,8 @@ export const press = {
     { name: "Ollie Varga", role: "Drums" },
   ],
   facts: [
-    { label: "From", value: "Lake Arden, Minnesota" },
-    { label: "For fans of", value: "Big choruses, analog synths, loud rooms" },
+    { label: "From", value: "Stockport, Greater Manchester" },
+    { label: "For fans of", value: "Big choruses, analogue synths, loud rooms" },
     { label: "Latest release", value: "Static Bloom (2026)" },
   ],
   quotes: [

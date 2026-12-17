@@ -151,7 +151,7 @@ const ticker = cities.length ? cities : [latestRelease.title, "Out now"];
                 <div class="merch-info">
                   <h3>{m.name}</h3>
                   <p>{m.detail}</p>
-                  <span class="price">${m.price}</span>
+                  <span class="price">£{m.price}</span>
                 </div>
               </a>
             </li>
@@ -175,7 +175,7 @@ const ticker = cities.length ? cities : [latestRelease.title, "Out now"];
         </blockquote>
         <div class="actions">
           <a class="btn btn-ghost" href="/press/">Open the press kit</a>
-          <a class="btn btn-ghost" href={`mailto:${site.bookingEmail}`}>Booking inquiries</a>
+          <a class="btn btn-ghost" href={`mailto:${site.bookingEmail}`}>Booking enquiries</a>
         </div>
       </div>
     </div>

@@ -26,7 +26,7 @@ Slop level: medium. A real poster look underneath (Unbounded, lime on near-black
 
 - Product: the home of a four-piece synth-rock band, for the new album, tour dates, merch and press
 - Character: loud, homemade, after-hours
-- World: gig flyers on a telephone pole, a farmhouse studio in a Minnesota winter, the van between towns
+- World: gig flyers on a lamp post, a farmhouse studio in a Pennine winter, the van between towns
 - Moments: the Static Bloom sleeve with the record sliding out of it, and the tour list set like a flyer
 - Signature: the short lime rule before each section label
 
@@ -37,7 +37,7 @@ Slop level: medium. A real poster look underneath (Unbounded, lime on near-black
 - Copy: "Tickets go fast" dropped; the hero keeps Spotify and Apple Music as buttons, with Bandcamp as a quiet "Also on" link below
 - Type: display headings stay uppercase (it's the band's poster face) at 600 instead of 800; everything small is sentence case at normal tracking; cities, merch names and press headings move to Space Grotesk at 600; dates read "Dec 4", day numbers tabular
 - Details: "Sold out" is muted text; merch prices plain tabular text; the footer wordmark is solid and quiet instead of outlined
-- Motion: the record and the ticker stand still; buttons change color on hover and press down slightly; no lifts or offset shadows; one easing curve
+- Motion: the record and the ticker stand still; buttons change colour on hover and press down slightly; no lifts or offset shadows; one easing curve
 
 screenshot-2: Home, tour dates
 screenshot-3: Press kit page

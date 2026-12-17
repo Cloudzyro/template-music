@@ -10,11 +10,11 @@ const past = shows.filter((s) => s.date < today).sort((a, b) => b.date.localeCom
 const parts = (s: Show) => {
   const d = new Date(`${s.date}T12:00:00Z`);
   return {
-    month: d.toLocaleString("en-US", { month: "short", timeZone: "UTC" }),
-    day: d.toLocaleString("en-US", { day: "numeric", timeZone: "UTC" }),
-    year: d.toLocaleString("en-US", { year: "numeric", timeZone: "UTC" }),
-    weekday: d.toLocaleString("en-US", { weekday: "short", timeZone: "UTC" }),
-    full: d.toLocaleString("en-US", { dateStyle: "long", timeZone: "UTC" }),
+    month: d.toLocaleString("en-GB", { month: "short", timeZone: "UTC" }),
+    day: d.toLocaleString("en-GB", { day: "numeric", timeZone: "UTC" }),
+    year: d.toLocaleString("en-GB", { year: "numeric", timeZone: "UTC" }),
+    weekday: d.toLocaleString("en-GB", { weekday: "short", timeZone: "UTC" }),
+    full: d.toLocaleString("en-GB", { dateStyle: "long", timeZone: "UTC" }),
   };
 };
 ---
@@ -84,7 +84,7 @@ const parts = (s: Show) => {
     item.dataset.date = row.dataset.date;
     const time = document.createElement("time");
     time.dateTime = row.dataset.date!;
-    time.textContent = new Date(`${row.dataset.date}T12:00:00Z`).toLocaleString("en-US", { dateStyle: "long", timeZone: "UTC" });
+    time.textContent = new Date(`${row.dataset.date}T12:00:00Z`).toLocaleString("en-GB", { dateStyle: "long", timeZone: "UTC" });
     const where = document.createElement("span");
     where.textContent = `${row.querySelector(".city")?.textContent}, ${row.querySelector(".venue")?.firstChild?.textContent?.trim()}`;
     item.append(time, where);
